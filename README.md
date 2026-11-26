@@ -1,6 +1,6 @@
 # Office Documents to Markdown (DOCX, PPTX, XLSX)
 
-Give it DOCX, PPTX, XLSX (and ODT, ODP, ODS) URLs, get clean Markdown, plain text, tables as JSON and metadata for each one, ready for LLM and RAG pipelines. Slides with speaker notes, one table per sheet. No OCR. You pay only for documents that were converted.
+Converts DOCX, PPTX, XLSX and ODT/ODP/ODS URLs to Markdown, plain text and tables as JSON, one record per file, with slide notes, sheets and counts. File content only: no OCR, no old .doc/.xls/.ppt, no author fields, formulas not recalculated.
 
 **▶ Run it on Apify Store: https://apify.com/far003/office-docs-markdown**
 
@@ -100,7 +100,7 @@ print(items)
 
 ## Pricing
 
-Pay per result — see the current price on the Store page.
+Pay per event, no subscription. The current price, and what is free, is on the [Apify Store page](https://apify.com/far003/office-docs-markdown).
 
 ## Data source & licence
 
